@@ -1,7 +1,7 @@
 ## Hey there 👋
 
 - 💡 I'm a self-taught developer that decided to take a part-time hobby and turn it into a full-time job!
-- 🔭 I’m currently working on my Bachelor's Degree in Mathematics and Computer Science
+- 🔭 I’m currently working on my Master's Degree in Information Security
 - 🌱 Always available to help with open-source code and ideas that need refining
 - 📫 You can reach me through my email: contact@mrtomato.dev
 
